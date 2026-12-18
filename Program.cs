@@ -60,38 +60,126 @@
 
 
 
-int[] GenerateScheduleSlots(int lessonsCount) {
-    int[] slots = new int[lessonsCount];
+// int[] GenerateScheduleSlots(int lessonsCount) {
+//     int[] slots = new int[lessonsCount];
 
-    for (int i = 0; i < lessonsCount; i++) {
-        slots[i] = i + 1;
-    }
+//     for (int i = 0; i < lessonsCount; i++) {
+//         slots[i] = i + 1;
+//     }
 
-    return slots;
-}
+//     return slots;
+// }
 
-int[] GenerateEvenSlots(int lessonsCount) {
-    int[] slots = new int[lessonsCount];
+// int[] GenerateEvenSlots(int lessonsCount) {
+//     int[] slots = new int[lessonsCount];
 
-    for (int i = 0; i < lessonsCount; i++) {
-        slots[i] = (i + 1) * 2;
-    }
+//     for (int i = 0; i < lessonsCount; i++) {
+//         slots[i] = (i + 1) * 2;
+//     }
 
-    return slots;
-}
+//     return slots;
+// }
 
-int[] slots = GenerateScheduleSlots(6);
+// int[] slots = GenerateScheduleSlots(6);
 
-foreach (int slot in slots) {
-    Console.WriteLine(slot);
-}
+// foreach (int slot in slots) {
+//     Console.WriteLine(slot);
+// }
 
-int[] evenSlots = GenerateEvenSlots(6);
+// int[] evenSlots = GenerateEvenSlots(6);
 
-foreach (int slot in evenSlots) {
-    Console.WriteLine(slot);
-}
-
-
+// foreach (int slot in evenSlots) {
+//     Console.WriteLine(slot);
+// }
 
 
+
+
+// // Задача  B
+// int[] sortList = {5, 6, 1, 8, 3, 9, 1, 5, 7, 9 };
+
+// for (int i = 0; i < sortList.Length - 1; i++)
+// {
+//     for (int j = 0; j < sortList.Length - 1 - i; j++)
+//     {
+//         if (sortList[j] < sortList[j + 1])
+//         {
+//             int temp = sortList[j];
+//             sortList[j] = sortList[j + 1];
+//             sortList[j + 1] = temp;
+//         }
+//     }
+// }
+
+// foreach (int list in sortList)
+// {
+//     Console.WriteLine(list);
+// }
+
+
+// // Задача  Г
+// int[] GenerateEvenNumbers(int n)
+// {
+//     int count = n / 2;
+//     int[] result = new int[count];
+
+//     for (int i = 0; i < count; i++)
+//     {
+//         result[i] = (i + 1) * 2;
+//     }
+
+//     return result;
+// }
+
+// int[] evens = GenerateEvenNumbers(9);
+// foreach(int num in evens)
+// {
+//     Console.WriteLine(num);
+// }
+
+
+
+
+
+// Console.Write("Введите свою фамилию: ");
+// string surname = Console.ReadLine()!.Trim();
+// if (string.IsNullOrEmpty(surname)) {
+// Console.WriteLine("Фамилия не введена. Завершение работы.");
+// return;
+// }
+// Random rnd = new(surname.GetHashCode() + DateTime.Now.DayOfYear);
+// var assigned = Enumerable.Range(1, 10)
+// .OrderBy(_ => rnd.Next())
+// .Take(2)
+// .OrderBy(x => x)
+// .ToList();
+// Console.WriteLine($"Задачи: №{assigned[0]} и №{assigned[1]}");
+
+
+
+
+// // Вариант 1. Сумма введённыхчисел
+// Console.Write("Введите размер массива: ");
+// int count = int.Parse(Console.ReadLine());
+
+// int[] numbers = new int[count];
+// int sum = 0;
+
+// for (int i = 0; i < count; i++)
+// {
+//     Console.Write("Введите число " + (i + 1) + ": ");
+//     numbers[i] = int.Parse(Console.ReadLine());
+//     sum += numbers[i];
+// }
+
+// Console.WriteLine("Сумма: " + sum);
+
+
+// // Вариант 6. Медиана
+int[] array = { 7, 2, 9, 4, 5 };
+
+Array.Sort(array);
+
+int median = array[array.Length / 2];
+
+Console.WriteLine("Медиана: " + median);
